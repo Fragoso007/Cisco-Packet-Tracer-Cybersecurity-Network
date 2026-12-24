@@ -1,6 +1,6 @@
 ## Network Topology
 
-![Network Topology](screenshots/network-topology.png)
+![Network Topology](screenshots/network-topology.png.png)
 
 <html>
 <body>

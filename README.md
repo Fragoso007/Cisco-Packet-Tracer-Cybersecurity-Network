@@ -1,3 +1,7 @@
+## Network Topology
+
+![Network Topology](screenshots/network-topology.png)
+
 <html>
 <body>
 <!--StartFragment--><h1><span>Cisco Packet Tracer – Cybersecurity Network Project</span></h1><h2><span>Project Overview</span></h2><p><span>This project demonstrates the design and configuration of an enterprise-style network using Cisco Packet Tracer.</span></p><p><span>The network separates three departments (IT, Finance, and HR) using VLANs and implements DHCP, inter-VLAN routing, and Access Control Lists (ACLs).</span></p><h2><span>Network Topology</span></h2><p><span>The network includes:</span></p><ul><li><p><span>1 Cisco 2911 Router</span></p></li><li><p><span>4 Cisco 2960 Switches</span></p></li><li><p><span>1 DHCP Server</span></p></li><li><p><span>15 PCs across three departments</span></p></li></ul><h2><span>VLAN Configuration</span></h2>
